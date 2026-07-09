@@ -222,6 +222,30 @@ The optimistic vision for interpretability in AI safety is that it can provide *
 
 All current interpretability tools are retrospective — they analyze a model after training, on a specific input. For safety applications, you might want to monitor the model's internal state at inference time and intervene if the internal state looks concerning.
 
-**What we know**: Feature activation monitoring is computationally cheap (forward pass through the SAE). Attribution graph construction is expensive. Real-time monitoring seems feasible at the feature level, not at the circuit level.
+**What we know**: Feature activation monitoring is computationally cheap (forward pass through the SAE). Attribution graph construction is expensive. Real-time monitoring seems feasible at the feature level, not at the circuit level. J-space monitoring (Ch. 16) operates in a single forward pass and has demonstrated safety-relevant detections in staged experiments.
 
 > ❓ What is the minimum information about a model's internal state that is needed to make safety-relevant decisions about its outputs, and can that information be extracted cheaply enough to run at inference time?
+
+---
+
+## Cluster 6: J-Space and the Global Workspace
+
+*Problems arising from Ch. 16 — still early-stage.*
+
+### 6.1 What determines workspace entry?
+
+J-space has a finite capacity (~a few dozen concepts at once). The mechanism that selects which concepts enter the workspace at any given position is unknown. Is it determined by attention patterns in preceding layers? A dedicated gating mechanism? Competition between candidate concepts?
+
+> ❓ Can we identify the computational mechanism that decides what enters J-space? Is it a single identifiable circuit, or an emergent property of many interacting components?
+
+### 6.2 Does the global workspace structure generalize across architectures?
+
+The J-space findings come from Claude. Whether GPT-family models, Llama, Gemma, or models trained with different objectives have the same workspace structure is untested.
+
+> ❓ Apply the five Global Workspace Theory tests (reportability, modulation, causal efficacy, flexibility, automaticity) to open-weight models. Do all five properties hold? Are there architectures where the workspace is absent or structured differently?
+
+### 6.3 Can J-space monitoring be adversarially defeated?
+
+If J-space monitoring becomes a deployed safety tool, models could potentially be adversarially trained to hide concerning concepts outside J-space while preserving the behaviors that produce those concepts.
+
+> ❓ How robust is J-space detection to models trained to minimize J-space signatures of deceptive intent while maintaining deceptive behavior? Is the workspace structure intrinsic to how deliberate reasoning is done, or is it an artifact that can be moved?

@@ -22,6 +22,7 @@ Quick reference across all papers covered in the handbook.
 | 13 | Attribution Graphs / Biology of LLM (Lindsey et al., 2025) | Claude 3.5 Haiku | Cross-layer transcoders | Causal multi-step computation traces; reveals metacognitive gap | Works on ~25% of prompts; computational cost high; interpretations require manual validation |
 | 14 | Progress Measures for Grokking (Nanda et al., 2023) | Small transformer | Circuit analysis + probes | Full mechanistic account of a training phenomenon; mech interp as predictive science | Restricted to very small models performing well-defined tasks |
 | 15 | Discovering Latent Knowledge (Burns et al., 2022) | GPT-family | Contrast-consistent search | Extracts latent beliefs independent of output behavior; alignment-relevant | CCS assumptions may not hold; probes may detect surface patterns, not genuine beliefs |
+| 16 | A Global Workspace in Language Models (Gurnee, 2026) | Claude 3 / GPT-2 | Jacobian lens (J-lens); J-space projection | Identifies latent reasoning concepts before verbalization; detects hidden intent (deception, data fabrication) in J-space before output | Only captures single-token concepts; J-space is ~6–7% of activation variance; entry mechanism unknown; findings from Claude only |
 
 ---
 
@@ -99,4 +100,12 @@ Attribution Graphs (Ch. 13)
 Language Models Explain Neurons (Ch. 12)
   ↓ descriptions plausible but are they faithful?
 Discovering Latent Knowledge (Ch. 15)  [connects via: output may not reflect beliefs]
+
+Discovering Latent Knowledge (Ch. 15)
+  ↓ latent beliefs detectable; what about latent reasoning?
+Global Workspace / J-Lens (Ch. 16)  [extends: from probing beliefs to probing in-progress deliberation]
+
+Scaling Monosemanticity (Ch. 11)  [attribution > activation]
+  ↓ which features are causally active, not just present?
+Global Workspace / J-Lens (Ch. 16)  [J-space = gradient-based causal influence; no SAE training needed]
 ```

@@ -71,6 +71,7 @@ A 100–150 page field guide to mechanistic interpretability — how the science
 |---------|-------|------|
 | [Ch. 14 — Progress Measures for Grokking](part-5-emerging/ch14-progress-measures-grokking.md) | Nanda et al. | 2023 |
 | [Ch. 15 — Discovering Latent Knowledge](part-5-emerging/ch15-discovering-latent-knowledge.md) | Burns et al. | 2022 |
+| [Ch. 16 — A Global Workspace in Language Models](part-5-emerging/ch16-global-workspace.md) | Gurnee, Anthropic | 2026 |
 
 ---
 
@@ -102,6 +103,9 @@ A 100–150 page field guide to mechanistic interpretability — how the science
                 ↓
 2025+       "Can we trace internal computation chains?"
             Attribution graphs and biology of LLMs
+                ↓
+2026        "Can we read what the model is thinking before it speaks?"
+            Jacobian lens, J-space, global workspace
 ```
 
 ---

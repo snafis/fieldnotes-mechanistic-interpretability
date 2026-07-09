@@ -113,6 +113,7 @@ Each era asks a question that the previous era's tools couldn't answer:
 | 2023 | Can we recover features? | Sparse autoencoders, probing | Does it work at scale? |
 | 2024 | Does SAE work at scale? | Scaled SAEs, feature steering | Can we trace circuits? |
 | 2025 | Can we trace circuits? | Attribution graphs | Works 25% of the time |
+| 2026 | Can we read latent intent? | Jacobian lens (J-space) | Entry mechanism unknown; Claude-specific |
 | Future | ? | ? | ? |
 
 ---
@@ -126,5 +127,5 @@ The next open questions, in rough order of proximity:
 3. **Circuit composition**: Understanding how circuits connect to produce complex behaviors
 4. **Interpretability evaluation**: Developing gold-standard measures for whether an explanation is *mechanistically correct*
 5. **Scaling to trillion-parameter models**: Whether any current technique can describe computation in the largest models
-6. **Safety applications**: Using interpretability to detect deceptive alignment, monitor internal reasoning at inference, and audit internal representations for safety violations
+6. **Safety applications**: Using interpretability to detect deceptive alignment, monitor internal reasoning at inference, and audit internal representations for safety violations — J-space (Ch. 16) is the first practical step: reading latent intent in real time before it reaches output
 7. **Training-time monosemanticity**: Whether we can build training objectives that produce interpretable representations from the start, rather than reverse-engineering them after the fact

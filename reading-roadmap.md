@@ -21,6 +21,8 @@ Scaling Monosemanticity (2024)
     ↓  "SAEs work at production scale — but we still can't trace computation"
 Attribution Graphs (2025)
     ↓  "We can now trace multi-step reasoning — in ~25% of cases"
+Global Workspace / J-Lens (2026)
+    ↓  "We can read latent intent before output — but only for single-token concepts"
 [Open frontier]
 ```
 
@@ -152,6 +154,15 @@ Attribution Graphs (2025)
 
 ---
 
+### Ch. 16 — A Global Workspace in Language Models (Gurnee, 2026)
+
+**What to read**: Gurnee, W., "A Global Workspace in Language Models," Anthropic, 2026.  
+**Why here**: CCS (Ch. 15) asked whether a model's *beliefs* are detectable in activations. J-lens asks whether a model's *in-progress reasoning* is detectable — what concepts is the model using right now, before it produces output? This is the most direct safety application in the handbook: detecting hidden intent before it becomes action.  
+**Key concept to lock in**: The J-lens vector for token $t$ is the gradient of $P(\text{model says } t \text{ in future})$ with respect to the current residual stream. These vectors form a workspace that concentrates deliberate, multi-step reasoning while leaving automatic processing outside it.  
+**Transition from Ch. 15**: CCS reveals latent *facts* the model knows but doesn't say. J-space reveals latent *concepts* the model is actively reasoning with. The former is epistemology; the latter is process monitoring.
+
+---
+
 ## Field coverage at a glance
 
 | What the paper is about | Chapters |
@@ -165,3 +176,4 @@ Attribution Graphs (2025)
 | Tracing multi-step computation | 13 |
 | Using mech interp to understand training | 14 |
 | Using mech interp to probe beliefs | 15 |
+| Reading latent intent before output | 16 |

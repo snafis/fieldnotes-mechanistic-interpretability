@@ -46,6 +46,9 @@ Read every chapter sequentially. At the end of each part, pause and read the cor
 ### Path 4: Research project entry
 Pick a chapter based on your interests. Read it, then read the corresponding `Open Research Questions` and `Project Ideas` sections. Check `synthesis/open-problems.md` for related gaps. Then go read the paper.
 
+### Path 5: Safety-adjacent thread
+Read Chapters 1, 11, 13, 15, 16 in order. This traces the line from "finding safety features in SAEs" (Ch. 11) → "tracing how reasoning produces output" (Ch. 13) → "detecting latent beliefs" (Ch. 15) → "reading latent intent before output" (Ch. 16). Each paper extends what the previous one could detect about a model's internal state.
+
 ## Using the cross-references
 
 Chapters reference each other with `→ Ch. N` notation. These are not just "see also" links — they indicate a direct intellectual dependency. When Chapter 9 says "→ Ch. 8", it means Chapter 9 was written *in response to* the limitation identified in Chapter 8.
